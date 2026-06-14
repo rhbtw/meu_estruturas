@@ -57,27 +57,26 @@ namespace Estruturas
 
         }
 
-        private void btnDoWhile_Click(object sender, EventArgs e)
+        private void btnQuadrado_Click(object sender, EventArgs e)
         {
-            int num = 1;
             lsbMostra.Items.Clear();
 
-            do
+            for (int i = 1; i <= 100; i++)
             {
-                lsbMostra.Items.Add((num * num).ToString());
-                num++;
+                lsbMostra.Items.Add($"O quadrado de {i} é {i * i}");
             }
-            while (num <= 5);
         }
 
-        private void btnFor_Click(object sender, EventArgs e)
+        private void btnTabuada_Click(object sender, EventArgs e)
         {
-            int maisvc = 0;
+            int numero = 7; // Aqui você pode fixar um número ou pegar de um TextBox depois
             lsbMostra.Items.Clear();
 
-            for (maisvc = 1; maisvc <= 25000; maisvc *= 5)
+            lsbMostra.Items.Add($"--- TABUADA DO {numero} ---");
+
+            for (int i = 1; i <= 10; i++)
             {
-                lsbMostra.Items.Add(maisvc.ToString());
+                lsbMostra.Items.Add($"{numero} x {i} = {numero * i}");
             }
         }
 

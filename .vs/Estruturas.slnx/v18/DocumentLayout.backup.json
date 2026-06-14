@@ -1,26 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\",
+  "WorkspaceRootPath": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\wagner\\desktop\\estruturas.net\\estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|C:\\Users\\Wagner\\Desktop\\estruturas.Net\\estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|C:\\Users\\Wagner\\Desktop\\estruturas.Net\\estruturas\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\wagner\\desktop\\estruturas.net\\estruturas\\principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\gabri\\wagner\\estruturas.net\\estruturas\\principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\wagner\\desktop\\estruturas.net\\estruturas\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\gabri\\wagner\\estruturas.net\\estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\gabri\\wagner\\estruturas.net\\estruturas\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|c:\\users\\gabri\\wagner\\estruturas.net\\estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6760A53B-87AF-7B8B-4410-837808F4AF84}|Estruturas\\Estruturas.csproj|solutionrelative:estruturas\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,69 +26,87 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Principal.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Principal.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Principal.cs",
               "RelativeDocumentMoniker": "Estruturas\\Principal.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Principal.cs [Projeto]",
+              "ToolTip": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Principal.cs [Projeto]",
               "RelativeToolTip": "Estruturas\\Principal.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T11:44:45.042Z",
+              "WhenOpened": "2026-06-14T22:37:51.993Z",
               "EditorCaption": " [Projeto]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Principal.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Principal.cs",
-              "RelativeDocumentMoniker": "Estruturas\\Principal.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Principal.cs",
-              "RelativeToolTip": "Estruturas\\Principal.cs",
-              "ViewState": "AgIAAHoAAAAAAAAAAADwv4MAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T23:03:28.741Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Cadastro.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Cadastro.cs",
-              "RelativeDocumentMoniker": "Estruturas\\Cadastro.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Cadastro.cs",
-              "RelativeToolTip": "Estruturas\\Cadastro.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAlwBUAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T12:15:34.506Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "Principal.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Principal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Principal.Designer.cs",
               "RelativeDocumentMoniker": "Estruturas\\Principal.Designer.cs",
-              "ToolTip": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Principal.Designer.cs",
+              "ToolTip": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Principal.Designer.cs",
               "RelativeToolTip": "Estruturas\\Principal.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAALUAAAAAAAAAAAAmwMYAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-14T23:04:10.088Z",
+              "WhenOpened": "2026-06-14T22:37:23.149Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Cadastro.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\Wagner\\Desktop\\estruturas.Net\\Estruturas\\Cadastro.cs",
+              "Title": "Cadastro.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Cadastro.cs",
               "RelativeDocumentMoniker": "Estruturas\\Cadastro.cs",
-              "ToolTip": "C:\\Users\\Wagner\\estruturas.Net\\Estruturas\\Cadastro.cs [Projeto]",
-              "RelativeToolTip": "..\\..\\estruturas.Net\\Estruturas\\Cadastro.cs [Projeto]",
+              "ToolTip": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Cadastro.cs",
+              "RelativeToolTip": "Estruturas\\Cadastro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T11:50:00.379Z"
+              "WhenOpened": "2026-05-18T12:15:34.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "2e47fda8-cd77-4f1e-9258-592b3745b94f",
+        "Display": 0,
+        "X": 617,
+        "Y": 3,
+        "Width": 624,
+        "Height": 764,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Principal.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Principal.cs",
+              "RelativeDocumentMoniker": "Estruturas\\Principal.cs",
+              "ToolTip": "C:\\Users\\gabri\\Wagner\\estruturas.Net\\Estruturas\\Principal.cs",
+              "RelativeToolTip": "Estruturas\\Principal.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T23:03:28.741Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -194,9 +194,9 @@
             btnFor.Name = "btnFor";
             btnFor.Size = new Size(91, 40);
             btnFor.TabIndex = 9;
-            btnFor.Text = "For";
+            btnFor.Text = "Tabuada";
             btnFor.UseVisualStyleBackColor = true;
-            btnFor.Click += btnFor_Click;
+            btnFor.Click += btnTabuada_Click;
             // 
             // btnBreak
             // 
@@ -214,9 +214,9 @@
             btnDoWhile.Name = "btnDoWhile";
             btnDoWhile.Size = new Size(91, 40);
             btnDoWhile.TabIndex = 7;
-            btnDoWhile.Text = "Do...While";
+            btnDoWhile.Text = "Quadrado";
             btnDoWhile.UseVisualStyleBackColor = true;
-            btnDoWhile.Click += btnDoWhile_Click;
+            btnDoWhile.Click += btnQuadrado_Click;
             // 
             // btnForEach
             // 
